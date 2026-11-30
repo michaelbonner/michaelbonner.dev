@@ -168,13 +168,6 @@ const entries = [
 		locations: ['Downtown', 'Sugarhouse', 'Midvale']
 	},
 	{
-		name: 'Proper Burger',
-		tags: ['Burger'],
-		rating: 8,
-		pricePerPerson: 15,
-		locations: ['Downtown']
-	},
-	{
 		name: 'Red Iguana',
 		tags: ['Mexican'],
 		rating: 8,
@@ -215,7 +208,7 @@ const entries = [
 		tags: ['Pizza'],
 		rating: 8,
 		pricePerPerson: 20,
-		locations: ['South Salt Lake']
+		locations: ['Murray']
 	},
 	{
 		name: 'Zhu Ting Ji 竹亭记',

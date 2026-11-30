@@ -21,8 +21,7 @@ const imageModules = import.meta.glob<Picture>('/src/lib/images/restaurants/*.jp
 const imageNameAliases: Record<string, string> = {
 	frankies: 'frankie s pizza and pasta',
 	'ganesh indian cuisine': 'ganesh',
-	'pretty bird hot chicken': 'pretty bird',
-	'proper burger company': 'proper burger'
+	'pretty bird hot chicken': 'pretty bird'
 };
 
 const normalizeRestaurantName = (value: string) =>
