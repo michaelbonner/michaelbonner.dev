@@ -273,6 +273,7 @@
 			item: {
 				'@type': 'Restaurant',
 				name: restaurant.name,
+				url: restaurant.website,
 				servesCuisine: restaurant.tags,
 				priceRange: `$${restaurant.pricePerPerson} per person`,
 				address: {
@@ -309,6 +310,21 @@
 	<!-- eslint-disable-next-line svelte/no-at-html-tags -->
 	{@html `<${'script'} type="application/ld+json">${itemListSchema}</${'script'}>`}
 </svelte:head>
+
+{#snippet websiteLink(restaurant: Restaurant)}
+	{#if restaurant.website}
+		<a
+			href={restaurant.website}
+			target="_blank"
+			rel="noopener noreferrer"
+			aria-label={`Website for ${restaurant.name}`}
+			class={classNames(classes.label, 'hover:text-accent underline underline-offset-2')}
+			onclick={(event) => event.stopPropagation()}
+		>
+			Website
+		</a>
+	{/if}
+{/snippet}
 
 <div class="container mx-auto px-6 sm:px-8">
 	<header class="grid max-w-[58ch] gap-5 py-16 lg:py-24">
@@ -537,6 +553,7 @@
 													>
 														Directions
 													</a>
+													{@render websiteLink(restaurant)}
 												</span>
 											</div>
 										</div>
@@ -608,6 +625,7 @@
 											>
 												Directions
 											</a>
+											{@render websiteLink(restaurant)}
 										</p>
 									</div>
 								</div>

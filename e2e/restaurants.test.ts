@@ -41,6 +41,30 @@ test.describe('Restaurants page', () => {
 		).toBeVisible();
 	});
 
+	test('links to a restaurant website from the table, map popup, and mobile card', async ({
+		page
+	}) => {
+		const linkName = 'Website for Antica Sicilia';
+		const website = 'https://anticasiciliautah.com/';
+		const row = page.locator('tr[data-restaurant="Antica Sicilia"]');
+		const tableLink = row.getByRole('link', { name: linkName });
+
+		await expect(tableLink).toBeVisible();
+		await expect(tableLink).toHaveAttribute('href', website);
+		await expect(tableLink).toHaveAttribute('target', '_blank');
+
+		await row.getByRole('button', { name: 'Antica Sicilia' }).click();
+		await expect(
+			page.locator('.leaflet-popup').getByRole('link', { name: linkName })
+		).toHaveAttribute('href', website);
+
+		await page.setViewportSize({ width: 390, height: 844 });
+		const card = page.locator('li[data-restaurant="Antica Sicilia"]');
+		const cardLink = card.getByRole('link', { name: linkName });
+		await expect(cardLink).toBeVisible();
+		await expect(cardLink).toHaveAttribute('href', website);
+	});
+
 	test('defaults to highest rated first', async ({ page }) => {
 		const ratings = await page.locator('tbody tr td:last-child').allTextContents();
 		const values = ratings.map((text) => Number(text.split('/')[0]));
