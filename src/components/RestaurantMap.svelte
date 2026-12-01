@@ -111,6 +111,7 @@
 			<span class="restaurant-popup__meta">${escapeHtml(restaurant.tags.join(', '))} &middot; $${restaurant.pricePerPerson}/person &middot; ${restaurant.rating}/10</span>
 			<span class="restaurant-popup__address">${escapeHtml(restaurant.locations.join('/'))}</span>
 			<a class="restaurant-popup__link" href="${escapeHtml(mapsUrl)}" target="_blank" rel="noopener noreferrer">Directions</a>
+			${restaurant.website ? `<a class="restaurant-popup__link" href="${escapeHtml(restaurant.website)}" target="_blank" rel="noopener noreferrer" aria-label="Website for ${escapeHtml(restaurant.name)}">Website</a>` : ''}
 		`;
 	};
 

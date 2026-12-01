@@ -10,6 +10,7 @@ export type RestaurantEntry = {
 	/** Personal rating on the source list's 10-point scale. */
 	rating: number;
 	notes?: string;
+	website?: string;
 	/** Approximate cost in dollars for one person. */
 	pricePerPerson: number;
 	/** Neighborhoods or cities where the restaurant has a location. */
@@ -31,6 +32,7 @@ export type Restaurant = RestaurantEntry & {
 const entries = [
 	{
 		name: 'Antica Sicilia',
+		website: 'https://anticasiciliautah.com/',
 		tags: ['Italian'],
 		rating: 9,
 		pricePerPerson: 50,
@@ -38,6 +40,7 @@ const entries = [
 	},
 	{
 		name: 'Blacksmith Ice Cream',
+		website: 'https://blacksmithicecream.com/',
 		tags: ['Ice Cream'],
 		rating: 9,
 		pricePerPerson: 5,
@@ -45,6 +48,7 @@ const entries = [
 	},
 	{
 		name: 'Bricks Corner',
+		website: 'https://brickscorner.com/',
 		tags: ['Pizza'],
 		rating: 9,
 		notes: 'Detroit style',
@@ -53,6 +57,7 @@ const entries = [
 	},
 	{
 		name: "Caffe d'Bolla",
+		website: 'https://shop.caffedbolla.com/',
 		tags: ['Coffee'],
 		rating: 10,
 		notes: 'The best espresso in Utah',
@@ -61,6 +66,7 @@ const entries = [
 	},
 	{
 		name: 'Chanon Thai Cafe',
+		website: 'https://chanonthaislc.com/',
 		tags: ['Thai'],
 		rating: 9,
 		pricePerPerson: 20,
@@ -68,6 +74,7 @@ const entries = [
 	},
 	{
 		name: 'Cosmica',
+		website: 'https://www.cosmicasaltlake.com/',
 		tags: ['Pizza', 'New American'],
 		rating: 9,
 		pricePerPerson: 50,
@@ -75,6 +82,7 @@ const entries = [
 	},
 	{
 		name: 'Dolcetti Gelato',
+		website: 'https://dolcettigelato.com/',
 		tags: ['Ice Cream'],
 		rating: 8,
 		pricePerPerson: 10,
@@ -82,6 +90,7 @@ const entries = [
 	},
 	{
 		name: "Frankie's Pizza and Pasta",
+		website: 'https://frankiespizzapasta.com/',
 		tags: ['Pizza'],
 		rating: 10,
 		notes: "Best New York style in Utah, also don't skip the pasta",
@@ -98,6 +107,7 @@ const entries = [
 	},
 	{
 		name: 'Ganesh',
+		website: 'https://ganeshindian.com/midvale',
 		tags: ['Indian'],
 		rating: 9,
 		pricePerPerson: 20,
@@ -105,6 +115,7 @@ const entries = [
 	},
 	{
 		name: 'Grove Market and Deli',
+		website: 'https://www.marketongrove.com/',
 		tags: ['Sandwich'],
 		rating: 8,
 		pricePerPerson: 10,
@@ -112,6 +123,7 @@ const entries = [
 	},
 	{
 		name: 'Honolulu Grill',
+		website: 'https://honolulugrill.net/en-US',
 		tags: ['Hawaiian'],
 		rating: 8,
 		pricePerPerson: 15,
@@ -119,6 +131,7 @@ const entries = [
 	},
 	{
 		name: 'Jinya',
+		website: 'https://www.jinyaramenbar.com/locations/',
 		tags: ['Ramen'],
 		rating: 8,
 		pricePerPerson: 15,
@@ -126,6 +139,7 @@ const entries = [
 	},
 	{
 		name: 'Laziz Kitchen',
+		website: 'https://lazizkitchen.com/',
 		tags: ['Mediterranean'],
 		rating: 8,
 		pricePerPerson: 20,
@@ -133,6 +147,7 @@ const entries = [
 	},
 	{
 		name: 'Osteria Amore',
+		website: 'https://www.osteriaamore.com/',
 		tags: ['Italian'],
 		rating: 9,
 		pricePerPerson: 50,
@@ -140,6 +155,7 @@ const entries = [
 	},
 	{
 		name: 'Paradise Biryani Pointe',
+		website: 'https://paradisebiryaniutah.com/',
 		tags: ['Indian'],
 		rating: 9,
 		pricePerPerson: 20,
@@ -147,6 +163,7 @@ const entries = [
 	},
 	{
 		name: 'Patty Shack',
+		website: 'https://order.toasttab.com/online/pattyshack',
 		tags: ['Burger'],
 		rating: 9,
 		notes: 'Nothing fancy, just solid ingredients and a tasty burger',
@@ -155,6 +172,7 @@ const entries = [
 	},
 	{
 		name: 'Phở 777',
+		website: 'https://www.pho777utah.com/contact-us',
 		tags: ['Vietnamese'],
 		rating: 8,
 		pricePerPerson: 15,
@@ -162,6 +180,7 @@ const entries = [
 	},
 	{
 		name: 'Pretty Bird',
+		website: 'https://prettybirdchicken.com/',
 		tags: ['Chicken'],
 		rating: 9,
 		pricePerPerson: 20,
@@ -169,6 +188,7 @@ const entries = [
 	},
 	{
 		name: 'Red Iguana',
+		website: 'https://www.rediguana.com/',
 		tags: ['Mexican'],
 		rating: 8,
 		pricePerPerson: 20,
@@ -176,6 +196,7 @@ const entries = [
 	},
 	{
 		name: 'Sauce Boss Southern Kitchen',
+		website: 'https://www.saucebosssouthernkitchen.com/',
 		tags: ['Comfort Food'],
 		rating: 9,
 		pricePerPerson: 20,
@@ -183,6 +204,7 @@ const entries = [
 	},
 	{
 		name: 'Sawadee',
+		website: 'https://www.sawadeethaiutah.com/home',
 		tags: ['Thai'],
 		rating: 8,
 		pricePerPerson: 20,
@@ -190,6 +212,7 @@ const entries = [
 	},
 	{
 		name: 'Settebello',
+		website: 'https://www.settebello.net/location-hours',
 		tags: ['Pizza'],
 		rating: 9,
 		notes: 'My favorite pizza in Utah',
@@ -198,6 +221,7 @@ const entries = [
 	},
 	{
 		name: 'Takashi',
+		website: 'https://www.takashisushi.com/',
 		tags: ['Sushi'],
 		rating: 9,
 		pricePerPerson: 50,
@@ -205,6 +229,7 @@ const entries = [
 	},
 	{
 		name: "Victor's pizza co",
+		website: 'https://www.victorspizzaslc.com/',
 		tags: ['Pizza'],
 		rating: 8,
 		pricePerPerson: 20,
@@ -212,6 +237,7 @@ const entries = [
 	},
 	{
 		name: 'Zhu Ting Ji 竹亭记',
+		website: 'https://www.zhutingji.com/',
 		tags: ['Chinese'],
 		rating: 8,
 		notes: 'Get the dumplings',
