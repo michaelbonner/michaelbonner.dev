@@ -1,10 +1,8 @@
 {
 	"name": "michaelbonner-dev",
-	"main": "./.svelte-kit/cloudflare/_worker.js",
 	"compatibility_date": "2026-02-12",
 	"compatibility_flags": ["nodejs_compat"],
 	"assets": {
-		"directory": "./.svelte-kit/cloudflare",
 		"binding": "ASSETS"
 	},
 	"vars": {
@@ -13,6 +11,9 @@
 		"PUBLIC_TURNSTILE_SITE_KEY": "0x4AAAAAACfvRumOPoxj99HQ",
 		"TELEGRAM_CHAT_ID": "5298372807"
 	},
+	// Enabled observability makes the Cloudflare Vite plugin default this to true,
+	// and the deploy then fails on maplibre-gl-worker.mjs's dangling sourceMappingURL.
+	"upload_source_maps": false,
 	"observability": {
 		"logs": {
 			"enabled": true,
