@@ -51,8 +51,8 @@
 			<p>Here's a screenshot of the tool:</p>
 
 			<figure>
-				<a href="https://screenshot-maker.bootpack.dev/" aria-label="PageSpeed testing website"
-					><enhanced:img alt="PageSpeed Testing" src={screenshotMaker} /></a
+				<a href="https://screenshot-maker.bootpack.dev/" aria-label="Screenshot Maker website"
+					><enhanced:img alt="Screenshot Maker home page" src={screenshotMaker} /></a
 				>
 			</figure>
 
