@@ -262,10 +262,10 @@
 			image: pizza
 		},
 		{
-			title: 'Live Vote',
+			title: 'livevoting.party',
 			description:
-				'Ask the room and see the answer instantly. Create a poll, put the QR code on screen, and watch the votes come in live as your audience answers from their phones.',
-			url: 'https://vote.michaelbonner.dev/',
+				'Ask the room and watch it light up. Put a QR code on screen, let everyone vote from their phones, and see the results bounce in live. Built for meetings, classrooms, trivia night, and the wedding toast.',
+			url: 'https://livevoting.party/',
 			image: vote
 		},
 		{
@@ -360,7 +360,7 @@
 		'Days Until',
 		'NHL Arenas To Visit',
 		'Pizza Size Price Calculator',
-		'Live Vote',
+		'livevoting.party',
 		'Which Route Is Faster'
 	]);
 	const saasProjects = otherThings
