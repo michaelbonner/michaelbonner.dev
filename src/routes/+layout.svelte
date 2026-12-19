@@ -52,6 +52,7 @@
 		{ label: 'Home', href: resolve('/') },
 		{ label: 'Blog', href: resolve('/blog') },
 		{ label: 'Uses', href: resolve('/uses') },
+		{ label: 'Resume', href: resolve('/resume') },
 		{ label: 'Favorite Restaurants', href: resolve('/restaurants') },
 		{ label: 'Patents', href: resolve('/patents') },
 		{ label: 'Contact', href: resolve('/contact') }
@@ -61,6 +62,7 @@
 		{ label: 'Home', href: resolve('/') },
 		{ label: 'Blog', href: resolve('/blog') },
 		{ label: 'Uses', href: resolve('/uses') },
+		{ label: 'Resume', href: resolve('/resume') },
 		{ label: 'Favorite Restaurants', href: resolve('/restaurants') },
 		{ label: 'Patents', href: resolve('/patents') },
 		{ label: 'Policies', href: resolve('/policies') },
@@ -332,7 +334,7 @@
 	<header
 		bind:this={headerEl}
 		class={classNames(
-			'border-rule sticky top-0 isolate z-30 border-b',
+			'border-rule sticky top-0 isolate z-30 border-b print:hidden',
 			'bg-ground/85 supports-[not(backdrop-filter:blur(0))]:bg-ground backdrop-blur-sm'
 		)}
 	>
@@ -431,7 +433,7 @@
 		{@render children_render?.()}
 	</main>
 
-	<footer class="border-rule bg-ground-sunken mt-24 border-t">
+	<footer class="border-rule bg-ground-sunken mt-24 border-t print:hidden">
 		<div class="container mx-auto grid gap-10 px-6 py-14 sm:px-8 lg:grid-cols-[1fr_auto]">
 			<div class="grid max-w-md gap-3">
 				<p class="text-h3 text-ink font-serif font-semibold">Michael Bonner</p>

@@ -30,6 +30,9 @@ bun run test:e2e         # Run Playwright E2E tests only
 bun run og               # Regenerate all OG cards into static/og/
 bun run og home blog     # Regenerate only the named cards
 
+# Resume PDF
+bun run resume:pdf       # Regenerate static/michael-bonner-resume.pdf from src/lib/data/resume.ts
+
 # Code Quality
 bun run check            # Type check with svelte-check
 bun run check:watch      # Type check in watch mode

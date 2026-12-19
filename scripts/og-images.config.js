@@ -49,6 +49,14 @@ export const cards = [
 			'The hardware, editors, and tools I reach for every day to build products for clients.'
 	},
 	{
+		name: 'resume',
+		route: '/resume',
+		eyebrow: 'Resume',
+		title: 'Michael Bonner',
+		description:
+			'Full-stack TypeScript developer and founder of Bootpack Digital in Salt Lake City. Building for the web since 2006.'
+	},
+	{
 		name: 'patents',
 		route: '/patents',
 		eyebrow: 'Patents',

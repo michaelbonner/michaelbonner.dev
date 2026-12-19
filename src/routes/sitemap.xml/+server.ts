@@ -15,6 +15,12 @@ export async function GET() {
 		{ url: '', priority: '1.0', changefreq: 'daily', lastmod: '2026-01-26T21:37:35-07:00' },
 		{ url: '/blog', priority: '0.9', changefreq: 'daily', lastmod: '2026-01-22T14:15:57-07:00' },
 		{ url: '/contact', priority: '0.8', changefreq: 'daily', lastmod: '2026-02-19T14:15:57-07:00' },
+		{
+			url: '/resume',
+			priority: '0.8',
+			changefreq: 'monthly',
+			lastmod: '2026-12-19T10:30:00-07:00'
+		},
 		{ url: '/uses', priority: '0.7', changefreq: 'monthly', lastmod: '2025-12-02T09:59:39-07:00' },
 		{
 			url: '/restaurants',
