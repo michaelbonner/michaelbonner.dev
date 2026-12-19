@@ -76,6 +76,7 @@ test.describe('Mobile navigation', () => {
 			'Home',
 			'Blog',
 			'Uses',
+			'Resume',
 			'Favorite Restaurants',
 			'Patents',
 			'Contact'
@@ -161,6 +162,7 @@ test.describe('Footer navigation', () => {
 			'Home',
 			'Blog',
 			'Uses',
+			'Resume',
 			'Favorite Restaurants',
 			'Patents',
 			'Policies',

@@ -12,6 +12,7 @@
 		"format": "prettier --write .",
 		"geocode": "bun ./scripts/geocode-restaurants.js",
 		"og": "bun ./scripts/generate-og-images.js",
+		"resume:pdf": "bun ./scripts/generate-resume-pdf.js",
 		"out": "bun outdated",
 		"up": "bun update",
 		"preinstall": "npx only-allow bun",
