@@ -152,7 +152,13 @@ export const actions: Actions = {
 				);
 			}
 		} catch (error) {
-			console.error('Saved restaurant suggestion but the Telegram request failed:', error);
+			// Never log the raw error: some runtimes attach the request URL, which
+			// carries the bot token, to fetch errors.
+			const reason = error instanceof Error ? `${error.name}: ${error.message}` : String(error);
+			console.error(
+				'Saved restaurant suggestion but the Telegram request failed:',
+				reason.replace(/\/bot[^/\s]+/g, '/bot[REDACTED]').replaceAll(telegramBotToken, '[REDACTED]')
+			);
 		}
 
 		return { success: true };
