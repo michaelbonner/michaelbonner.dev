@@ -13,9 +13,10 @@
 
 	const workstationItems: UsesItem[] = [
 		{
-			title: 'MacBook Pro 14" M4 Pro - 48GB RAM',
-			href: 'https://www.apple.com/shop/buy-mac/macbook-pro/14-inch-space-black-standard-display-apple-m4-pro-with-14-core-cpu-and-20-core-gpu-24gb-memory-1tb',
-			description: "This computer is a beast. I've been using it since November 2024 and love it."
+			title: 'MacBook Pro 14" M5 Max - 64GB RAM',
+			href: 'https://www.apple.com/macbook-pro/',
+			description:
+				'This computer is a beast. The 14-inch PROLED XDR Display and 64GB of memory handle everything I throw at it.'
 		},
 		{
 			title: 'Apple Studio Display',
@@ -38,6 +39,12 @@
 	];
 
 	const developmentItems: UsesItem[] = [
+		{
+			title: 'Orca',
+			href: 'https://orca.dev/',
+			description:
+				'My workspace for running and managing AI coding agents across isolated git worktrees.'
+		},
 		{
 			title: 'TablePlus',
 			href: 'https://tableplus.com/',
@@ -116,11 +123,10 @@
 			description: 'Great for keeping things organized; super powerful and configurable'
 		},
 		{
-			href: 'https://ref.flowvoice.ai/bootpack',
-			title: 'Wispr Flow',
+			href: 'https://easycustomerfeedback.com/',
+			title: 'EasyCustomerFeedback',
 			description:
-				'An amazing AI tool for transcribing. I use it all the time for emails and project communications.',
-			isAffiliateLink: true
+				'A simple way to collect customer feedback, prioritize features, and keep customers in the loop.'
 		},
 		{
 			href: 'https://sharegoogleworkspace.advocate.impact.com/mzZ00Yw',
