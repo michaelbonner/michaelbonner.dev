@@ -193,6 +193,7 @@
 			description:
 				'Create a clean career page, collect applications, and track candidates without the clutter of a traditional ATS. A lightweight hiring tool for small and growing teams.',
 			url: 'https://joblisting.app/',
+			blogPost: '/blog/joblisting-app',
 			image: jobListing
 		},
 		{

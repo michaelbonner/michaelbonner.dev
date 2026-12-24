@@ -2,12 +2,24 @@ import chromeBasecampUiExtension from '#lib/images/chrome-basecamp-ui-extension.
 import gitBranchNameGenerator3 from '#lib/images/git-branch-name-generator-3.jpg?enhanced';
 import githubRepositoriesViewer from '#lib/images/github-repositories-viewer.jpg?enhanced';
 import itermAliasesTrimmed600 from '#lib/images/iterm-aliases-trimmed-600.jpg?enhanced';
+import jobListing from '#lib/images/projects/joblisting.jpg?enhanced';
 import pagespeed from '#lib/images/projects/pagespeed.jpg?enhanced';
 import screenshotMaker from '#lib/images/projects/screenshot-maker.webp?enhanced';
 import tuffWebsiteScreenshotTrimmed600 from '#lib/images/tuff-website-screenshot-trimmed-600.jpg?enhanced';
 import whatToDoInSaltLake from '#lib/images/projects/whattodoinsaltlake.jpg?enhanced';
 
 export const blogArticles = [
+	{
+		title: 'JobListing.app',
+		slug: 'joblisting-app',
+		teaser:
+			'A lightweight hiring tool for small teams: custom application forms, branded career pages, and candidate tracking for $10 a month.',
+		publishedAt: new Date('2026-12-23T16:00:00.000Z'),
+		readingTime: '3 minute read',
+		image: jobListing,
+		tags: ['projects', 'saas', 'sveltekit'],
+		relatedSlugs: ['what-to-do-in-salt-lake', 'screenshot-maker']
+	},
 	{
 		title: 'What To Do In Salt Lake',
 		slug: 'what-to-do-in-salt-lake',
@@ -17,7 +29,7 @@ export const blogArticles = [
 		readingTime: '3 minute read',
 		image: whatToDoInSaltLake,
 		tags: ['projects', 'events', 'sveltekit'],
-		relatedSlugs: ['screenshot-maker', 'pagespeed-testing']
+		relatedSlugs: ['joblisting-app', 'screenshot-maker', 'pagespeed-testing']
 	},
 	{
 		title: 'Screenshot Maker',
