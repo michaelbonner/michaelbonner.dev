@@ -11,6 +11,7 @@
 		description: string;
 		url: string;
 		image: Picture;
+		darkImage?: Picture;
 		github?: string;
 		blogPost?: string;
 		appStore?: string;
@@ -29,6 +30,7 @@
 		description,
 		url,
 		image,
+		darkImage = undefined,
 		github = undefined,
 		blogPost = undefined,
 		appStore = undefined,
@@ -47,6 +49,14 @@
 		compact
 			? '(min-width: 1280px) 300px, (min-width: 1024px) 400px, (min-width: 640px) 45vw, calc(100vw - 3rem)'
 			: '(min-width: 1024px) 560px, (min-width: 640px) 90vw, calc(100vw - 3rem)'
+	);
+
+	const imageClass = $derived(
+		classNames(
+			compact ? 'aspect-16/10' : 'aspect-16/9',
+			'w-full object-cover object-top',
+			'transition-transform duration-500 ease-out group-hover:scale-[1.02]'
+		)
 	);
 </script>
 
@@ -78,17 +88,25 @@
 			'group-hover:border-rule-strong group-hover:shadow-lift'
 		)}
 	>
-		<enhanced:img
-			alt=""
-			class={classNames(
-				compact ? 'aspect-16/10' : 'aspect-16/9',
-				'w-full object-cover object-top',
-				'transition-transform duration-500 ease-out group-hover:scale-[1.02]'
-			)}
-			loading={eager ? 'eager' : 'lazy'}
-			src={image}
-			{sizes}
-		/>
+		<picture>
+			{#if darkImage}
+				{#each Object.entries(darkImage.sources) as [format, srcset] (`dark-${format}`)}
+					<source {srcset} {sizes} type={`image/${format}`} media="(prefers-color-scheme: dark)" />
+				{/each}
+				<source srcset={darkImage.img.src} media="(prefers-color-scheme: dark)" />
+			{/if}
+			{#each Object.entries(image.sources) as [format, srcset] (`light-${format}`)}
+				<source {srcset} {sizes} type={`image/${format}`} />
+			{/each}
+			<img
+				alt=""
+				class={imageClass}
+				loading={eager ? 'eager' : 'lazy'}
+				src={image.img.src}
+				width={image.img.w}
+				height={image.img.h}
+			/>
+		</picture>
 	</a>
 
 	<h3 class={classNames(compact ? 'text-lead' : 'text-h3', 'font-serif font-semibold')}>

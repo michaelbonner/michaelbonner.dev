@@ -80,4 +80,60 @@ test.describe('Homepage project groups', () => {
 		}));
 		expect(scrollWidth).toBeLessThanOrEqual(clientWidth);
 	});
+
+	test('shows dark screenshots only when the site supports dark mode and the user prefers dark', async ({
+		page
+	}) => {
+		const darkSupportedTitles = [
+			'Which Route Is Faster',
+			'livevoting.party',
+			'Days Until',
+			'date-fns Format Helper',
+			'Cookie Parser',
+			'OCR Reader',
+			'Random String Generator'
+		];
+		const lightOnlyTitle = 'Book a Meeting Time';
+
+		const cardFor = (title: string) =>
+			page.locator('article', { has: page.getByRole('heading', { name: title }) });
+
+		const readCurrentSrc = (title: string) =>
+			cardFor(title)
+				.locator('img')
+				.evaluate((el: HTMLImageElement) => el.currentSrc);
+
+		await page.emulateMedia({ colorScheme: 'light' });
+		const lightSrcs = new Map<string, string>();
+		for (const title of [...darkSupportedTitles, lightOnlyTitle]) {
+			await cardFor(title).locator('img').scrollIntoViewIfNeeded();
+			await expect.poll(() => readCurrentSrc(title)).not.toBe('');
+			lightSrcs.set(title, await readCurrentSrc(title));
+		}
+
+		await page.emulateMedia({ colorScheme: 'dark' });
+		for (const title of darkSupportedTitles) {
+			const card = cardFor(title);
+			await card.locator('img').scrollIntoViewIfNeeded();
+			await expect.poll(() => readCurrentSrc(title)).not.toBe(lightSrcs.get(title));
+
+			const darkSrc = await readCurrentSrc(title);
+			const darkSourceUrls = await card
+				.locator('source[media="(prefers-color-scheme: dark)"]')
+				.evaluateAll((sources) =>
+					sources.flatMap((s) =>
+						(s.getAttribute('srcset') ?? '')
+							.split(',')
+							.map((entry) => new URL(entry.trim().split(/\s+/)[0], location.href).href)
+					)
+				);
+			expect(darkSourceUrls).toContain(darkSrc);
+		}
+
+		const lightOnlyCard = cardFor(lightOnlyTitle);
+		await expect(lightOnlyCard.locator('source[media="(prefers-color-scheme: dark)"]')).toHaveCount(
+			0
+		);
+		await expect.poll(() => readCurrentSrc(lightOnlyTitle)).toBe(lightSrcs.get(lightOnlyTitle));
+	});
 });
