@@ -88,6 +88,8 @@ test.describe('Homepage project groups', () => {
 			'Which Route Is Faster',
 			'livevoting.party',
 			'Days Until',
+			'Screenshot Maker',
+			'PageSpeed Testing',
 			'date-fns Format Helper',
 			'Cookie Parser',
 			'OCR Reader',

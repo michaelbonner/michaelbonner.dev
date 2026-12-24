@@ -35,6 +35,7 @@
 	import ocrDark from '#lib/images/projects/ocr-dark.jpg?enhanced';
 	import officelunch from '#lib/images/projects/officelunch.jpg?enhanced';
 	import pagespeed from '#lib/images/projects/pagespeed.jpg?enhanced';
+	import pagespeedDark from '#lib/images/projects/pagespeed-dark.jpg?enhanced';
 	import pizza from '#lib/images/projects/pizza.jpg?enhanced';
 	import podcasts from '#lib/images/projects/podcasts.jpg?enhanced';
 	import reelLineup from '#lib/images/projects/reel-lineup.jpg?enhanced';
@@ -43,6 +44,7 @@
 	import routePicker from '#lib/images/projects/route-picker.jpg?enhanced';
 	import routePickerDark from '#lib/images/projects/route-picker-dark.jpg?enhanced';
 	import screenshotMaker from '#lib/images/projects/screenshot-maker.jpg?enhanced';
+	import screenshotMakerDark from '#lib/images/projects/screenshot-maker-dark.jpg?enhanced';
 	import utahMountainAdventures from '#lib/images/projects/utah-mountain-adventures.jpg?enhanced&w=1600;1200;960;720;480';
 	import vote from '#lib/images/projects/vote.jpg?enhanced';
 	import voteDark from '#lib/images/projects/vote-dark.jpg?enhanced';
@@ -219,7 +221,8 @@
 			url: 'https://screenshot-maker.bootpack.dev/',
 			github: 'https://github.com/michaelbonner/screenshot-maker',
 			blogPost: '/blog/screenshot-maker',
-			image: screenshotMaker
+			image: screenshotMaker,
+			darkImage: screenshotMakerDark
 		},
 		{
 			title: 'Podcasts I Listen To',
@@ -254,7 +257,8 @@
 			url: 'https://pagespeed.bootpack.dev/',
 			github: 'https://github.com/michaelbonner/pagespeed',
 			blogPost: '/blog/pagespeed-testing',
-			image: pagespeed
+			image: pagespeed,
+			darkImage: pagespeedDark
 		},
 		{
 			title: 'NHL Arenas To Visit',
