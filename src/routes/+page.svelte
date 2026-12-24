@@ -15,8 +15,11 @@
 	import mainImage from '#lib/images/on-the-beach.jpg?enhanced&w=1600;1200;960;720;480';
 	import bookAMeetingTime from '#lib/images/projects/book-a-meeting-time.jpg?enhanced';
 	import cookieParser from '#lib/images/projects/cookie-parser.jpg?enhanced';
+	import cookieParserDark from '#lib/images/projects/cookie-parser-dark.jpg?enhanced';
 	import dateFnsFormat from '#lib/images/projects/date-fns-format.jpg?enhanced';
+	import dateFnsFormatDark from '#lib/images/projects/date-fns-format-dark.jpg?enhanced';
 	import daysUntil from '#lib/images/projects/days-until.jpg?enhanced';
+	import daysUntilDark from '#lib/images/projects/days-until-dark.jpg?enhanced';
 	import dkow from '#lib/images/projects/dkow.jpg?enhanced&w=1600;1200;960;720;480';
 	import easyCustomerFeedback from '#lib/images/projects/easycustomerfeedback.jpg?enhanced';
 	import energySafeKids from '#lib/images/projects/energy-safe-kids.jpg?enhanced&w=1600;1200;960;720;480';
@@ -29,16 +32,20 @@
 	import nefPas from '#lib/images/projects/nef-pas.jpg?enhanced&w=1600;1200;960;720;480';
 	import nhlArenas from '#lib/images/projects/nhl-arenas.jpg?enhanced';
 	import ocr from '#lib/images/projects/ocr.jpg?enhanced';
+	import ocrDark from '#lib/images/projects/ocr-dark.jpg?enhanced';
 	import officelunch from '#lib/images/projects/officelunch.jpg?enhanced';
 	import pagespeed from '#lib/images/projects/pagespeed.jpg?enhanced';
 	import pizza from '#lib/images/projects/pizza.jpg?enhanced';
 	import podcasts from '#lib/images/projects/podcasts.jpg?enhanced';
 	import reelLineup from '#lib/images/projects/reel-lineup.jpg?enhanced';
 	import randomStringGenerator from '#lib/images/projects/random-string-generator.jpg?enhanced';
+	import randomStringGeneratorDark from '#lib/images/projects/random-string-generator-dark.jpg?enhanced';
 	import routePicker from '#lib/images/projects/route-picker.jpg?enhanced';
+	import routePickerDark from '#lib/images/projects/route-picker-dark.jpg?enhanced';
 	import screenshotMaker from '#lib/images/projects/screenshot-maker.jpg?enhanced';
 	import utahMountainAdventures from '#lib/images/projects/utah-mountain-adventures.jpg?enhanced&w=1600;1200;960;720;480';
 	import vote from '#lib/images/projects/vote.jpg?enhanced';
+	import voteDark from '#lib/images/projects/vote-dark.jpg?enhanced';
 	import wasatchFabrication from '#lib/images/projects/wasatch-fabrication.jpg?enhanced&w=1600;1200;960;720;480';
 	import wasatchCovers from '#lib/images/projects/wasatchcovers.jpg?enhanced&w=1600;1200;960;720;480';
 	import whatToDoInSaltLake from '#lib/images/projects/whattodoinsaltlake.jpg?enhanced&w=1600;1200;960;720;480';
@@ -76,6 +83,7 @@
 		description: string;
 		url: string;
 		image: Picture;
+		darkImage?: Picture;
 		github?: string;
 		blogPost?: string;
 		appStore?: string;
@@ -227,7 +235,8 @@
 				'Sometimes you just want to have a timer to time a couple different routes and see which one is faster over time. This app does that. Plain and simple.',
 			url: 'https://www.whichrouteisfaster.com/',
 			github: 'https://github.com/michaelbonner/route-picker',
-			image: routePicker
+			image: routePicker,
+			darkImage: routePickerDark
 		},
 		{
 			title: 'GitHub Repository Collaborators Viewer',
@@ -267,7 +276,8 @@
 			description:
 				'Ask the room and watch it light up. Put a QR code on screen, let everyone vote from their phones, and see the results bounce in live. Built for meetings, classrooms, trivia night, and the wedding toast.',
 			url: 'https://livevoting.party/',
-			image: vote
+			image: vote,
+			darkImage: voteDark
 		},
 		{
 			title: 'Days Until',
@@ -275,7 +285,8 @@
 				'Have you ever wanted a site to just tell you how many days until a specific date? Well, here you go. Really I just needed something easy to start building Svelte projects.',
 			url: 'https://days-until.michaelbonner.dev/',
 			github: 'https://github.com/michaelbonner/days-until',
-			image: daysUntil
+			image: daysUntil,
+			darkImage: daysUntilDark
 		},
 		{
 			title: 'date-fns Format Helper',
@@ -283,7 +294,8 @@
 				'I always forget date-fns format strings. This site offers some sane defaults and makes it easy to see what the format string will look like.',
 			url: 'https://date-fns.michaelbonner.dev/',
 			github: 'https://github.com/michaelbonner/date-fns-format',
-			image: dateFnsFormat
+			image: dateFnsFormat,
+			darkImage: dateFnsFormatDark
 		},
 		{
 			title: 'Cookie Parser',
@@ -291,7 +303,8 @@
 				"Now you don't have to wonder what all the cookies on a site mean. Just copy and paste the cookies string and the site will tell you what cookies are present with links to learn more.",
 			url: 'https://cookie-parser.michaelbonner.dev/',
 			github: 'https://github.com/michaelbonner/cookie-parser',
-			image: cookieParser
+			image: cookieParser,
+			darkImage: cookieParserDark
 		},
 		{
 			title: 'OCR Reader',
@@ -299,7 +312,8 @@
 				'Just a little example of how Tesseract can be used to read text from an uploaded image.',
 			url: 'https://ocr.michaelbonner.dev/',
 			github: 'https://github.com/michaelbonner/tesseract-test',
-			image: ocr
+			image: ocr,
+			darkImage: ocrDark
 		},
 		{
 			title: 'Random String Generator',
@@ -307,7 +321,8 @@
 				"I got tired of Googling for a site and getting a bunch of cruft I don't need when trying to generate a random string, so I built a dead simple replacement.",
 			url: 'https://random-string-generator.michaelbonner.dev/',
 			github: 'https://github.com/michaelbonner/random-string-generator',
-			image: randomStringGenerator
+			image: randomStringGenerator,
+			darkImage: randomStringGeneratorDark
 		},
 		{
 			title: 'Redirects Wizard',
