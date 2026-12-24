@@ -99,6 +99,17 @@ export const cards = [
 
 	// Blog posts
 	{
+		name: 'blog-joblisting-app',
+		route: '/blog/joblisting-app',
+		eyebrow: 'Blog',
+		title: 'JobListing.app',
+		description:
+			'A lightweight hiring tool for small teams. Branded career pages, custom forms, and applicant tracking for $10 a month.',
+		meta: 'December 23, 2026 · 3 minute read',
+		image: 'src/lib/images/projects/joblisting.jpg',
+		imageStyle: 'thumb'
+	},
+	{
 		name: 'blog-what-to-do-in-salt-lake',
 		route: '/blog/what-to-do-in-salt-lake',
 		eyebrow: 'Blog',

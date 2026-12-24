@@ -4,6 +4,10 @@
 
 export const blogArticlesTestData = [
 	{
+		title: 'JobListing.app',
+		slug: 'joblisting-app'
+	},
+	{
 		title: 'What To Do In Salt Lake',
 		slug: 'what-to-do-in-salt-lake'
 	},
