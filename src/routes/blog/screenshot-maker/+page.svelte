@@ -35,9 +35,9 @@
 			<p>
 				I like to take screenshots of websites for a handful of reasons. It's helpful sometimes when
 				you're making dependency updates to have an easy visual of the before-and-after. I also add
-				screenshots of projects to the <A className="inline" href="https://redirectswizard.com/"
-					>Redirects Wizard</A
-				> project when viewing the index of redirect batches. I also take screenshots of projects for
+				screenshots of projects to the <A className="inline" href="https://redirectswizard.com/">
+					Redirects Wizard
+				</A> project when viewing the index of redirect batches. I also take screenshots of projects for
 				marketing and posting on websites. It's not the easiest thing to get a consistent screenshot of
 				a project, so I made a tool to do it.
 			</p>
@@ -51,24 +51,27 @@
 			<p>Here's a screenshot of the tool:</p>
 
 			<figure>
-				<a href="https://screenshot-maker.bootpack.dev/" aria-label="Screenshot Maker website"
-					><enhanced:img alt="Screenshot Maker home page" src={screenshotMaker} /></a
-				>
+				<a href="https://screenshot-maker.bootpack.dev/" aria-label="Screenshot Maker website">
+					<enhanced:img alt="Screenshot Maker home page" src={screenshotMaker} />
+				</a>
 			</figure>
 
 			<p>
 				You can find the tool here: <A
 					className="inline"
-					href="https://screenshot-maker.bootpack.dev/">screenshot-maker.bootpack.dev</A
-				>.
+					href="https://screenshot-maker.bootpack.dev/"
+				>
+					screenshot-maker.bootpack.dev
+				</A>.
 			</p>
 
 			<p>
 				You can find the source code here: <A
 					className="inline"
 					href="https://github.com/michaelbonner/screenshot-maker"
-					>github.com/michaelbonner/screenshot-maker</A
-				>. Feel free to fork it and make it your own.
+				>
+					github.com/michaelbonner/screenshot-maker
+				</A>. Feel free to fork it and make it your own.
 			</p>
 
 			<p

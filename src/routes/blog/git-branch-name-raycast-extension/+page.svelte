@@ -57,14 +57,14 @@
 			</p>
 
 			<p>
-				<a href="https://www.raycast.com/mbonner/git-branch-name-generator"
-					><img
+				<a href="https://www.raycast.com/mbonner/git-branch-name-generator">
+					<img
 						alt="Raycast Extension Install Button"
 						loading="lazy"
 						src="https://www.raycast.com/mbonner/git-branch-name-generator/install_button@2x.png"
 						style="height: 64px;"
-					/></a
-				>
+					/>
+				</a>
 			</p>
 
 			<figure>
@@ -101,14 +101,14 @@
 			</figure>
 
 			<p>
-				<a href="https://www.raycast.com/mbonner/git-branch-name-generator"
-					><img
+				<a href="https://www.raycast.com/mbonner/git-branch-name-generator">
+					<img
 						alt="Raycast Extension Install Button"
 						loading="lazy"
 						src="https://www.raycast.com/mbonner/git-branch-name-generator/install_button@2x.png"
 						style="height: 64px;"
-					/></a
-				>
+					/>
+				</a>
 			</p>
 
 			<p

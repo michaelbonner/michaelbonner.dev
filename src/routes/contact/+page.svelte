@@ -143,8 +143,9 @@
 							<span class="grid">
 								<span
 									class="text-ui text-ink group-hover:text-accent font-sans font-medium transition-colors"
-									>{social.label}</span
 								>
+									{social.label}
+								</span>
 								<span class={classes.label}>{social.handle}</span>
 							</span>
 						</a>

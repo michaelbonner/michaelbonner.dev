@@ -41,16 +41,16 @@
 			</p>
 
 			<p>
-				So I built <A className="inline" href="https://whattodoinsaltlake.com/"
-					>What To Do In Salt Lake</A
-				>. It's a free calendar of concerts, markets, comedy, sports, meetups, and everything else
-				happening around the Salt Lake Valley.
+				So I built <A className="inline" href="https://whattodoinsaltlake.com/">
+					What To Do In Salt Lake
+				</A>. It's a free calendar of concerts, markets, comedy, sports, meetups, and everything
+				else happening around the Salt Lake Valley.
 			</p>
 
 			<figure>
-				<a href="https://whattodoinsaltlake.com/" aria-label="What To Do In Salt Lake website"
-					><enhanced:img alt="What To Do In Salt Lake homepage" src={whatToDoInSaltLake} /></a
-				>
+				<a href="https://whattodoinsaltlake.com/" aria-label="What To Do In Salt Lake website">
+					<enhanced:img alt="What To Do In Salt Lake homepage" src={whatToDoInSaltLake} />
+				</a>
 			</figure>
 
 			<h2>What it does</h2>
@@ -106,22 +106,27 @@
 			<p>
 				If you live in or around Salt Lake, give it a try at <A
 					className="inline"
-					href="https://whattodoinsaltlake.com/">whattodoinsaltlake.com</A
-				>. And if you know about an event that isn't on there, suggest it. The calendar is only as
-				good as what's in it, and I'd much rather hear about the thing I'm missing.
+					href="https://whattodoinsaltlake.com/"
+				>
+					whattodoinsaltlake.com
+				</A>. And if you know about an event that isn't on there, suggest it. The calendar is only
+				as good as what's in it, and I'd much rather hear about the thing I'm missing.
 			</p>
 
 			<p>
 				It's also on your phone: get it from the <A
 					className="inline"
-					href="https://apps.apple.com/app/what-to-do-in-salt-lake/id6835025601">App Store</A
+					href="https://apps.apple.com/app/what-to-do-in-salt-lake/id6835025601"
 				>
+					App Store
+				</A>
 				for iPhone or from
 				<A
 					className="inline"
 					href="https://play.google.com/store/apps/details?id=com.bootpackdigital.whattodoinsaltlake"
-					>Google Play</A
-				> for Android.
+				>
+					Google Play
+				</A> for Android.
 			</p>
 
 			<p

@@ -61,11 +61,13 @@
 				class={classes.bodyLink}
 				target="_blank"
 				rel="noreferrer"
-				href="https://www.blackthornsoftware.com">Blackthorn Software</a
-			>. These patents are related to the construction project management platform
-			<a class={classes.bodyLink} target="_blank" rel="noreferrer" href="https://www.crewview.com"
-				>CrewView</a
-			>, which I helped build. You can
+				href="https://www.blackthornsoftware.com"
+			>
+				Blackthorn Software
+			</a>. These patents are related to the construction project management platform
+			<a class={classes.bodyLink} target="_blank" rel="noreferrer" href="https://www.crewview.com">
+				CrewView
+			</a>, which I helped build. You can
 			<a class={classes.bodyLink} href="/#projects">view more of my projects on the homepage</a>.
 		</p>
 	</header>
