@@ -131,7 +131,7 @@
 				<form
 					method="POST"
 					action="?/suggest"
-					use:enhance={({ controller }) => {
+					{@attach enhance(({ controller }) => {
 						const attempt = (submission += 1);
 						pending = controller;
 						submitting = true;
@@ -164,7 +164,7 @@
 									? result.data.error
 									: '') || 'Something went wrong sending that. Please try again.';
 						};
-					}}
+					})}
 					class="border-rule grid gap-5 border-t pt-5"
 				>
 					<p class="text-ink-muted font-serif text-[1.0625rem]">

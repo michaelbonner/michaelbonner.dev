@@ -22,18 +22,20 @@
 	xmlns="http://www.w3.org/2000/svg"
 >
 	<line
-		class="origin-center transition-transform duration-200 ease-out"
-		class:translate-y-[3px]={!open}
-		class:rotate-45={open}
+		class={[
+			'origin-center transition-transform duration-200 ease-out',
+			open ? 'rotate-45' : 'translate-y-[3px]'
+		]}
 		x1="3"
 		y1="10"
 		x2="17"
 		y2="10"
 	/>
 	<line
-		class="origin-center transition-transform duration-200 ease-out"
-		class:-translate-y-[3px]={!open}
-		class:-rotate-45={open}
+		class={[
+			'origin-center transition-transform duration-200 ease-out',
+			open ? '-rotate-45' : '-translate-y-[3px]'
+		]}
 		x1="3"
 		y1="10"
 		x2="17"

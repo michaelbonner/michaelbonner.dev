@@ -78,7 +78,7 @@
 			{:else}
 				<form
 					method="POST"
-					use:enhance
+					{@attach enhance()}
 					class={classNames(classes.surface, 'grid min-w-0 gap-5 p-4 sm:p-6 lg:p-8')}
 				>
 					{#if form?.error}
@@ -131,7 +131,7 @@
 			<h2 class={classes.eyebrow}>Elsewhere</h2>
 			<ul class="border-rule grid border-t">
 				{#each socials as social (social.label)}
-					{@const Icon = social.icon}
+					{const Icon = $derived(social.icon)}
 					<li class="border-rule border-b">
 						<a
 							href={social.href}

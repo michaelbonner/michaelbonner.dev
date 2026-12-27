@@ -117,9 +117,6 @@ test.describe('Homepage project groups', () => {
 		for (const title of darkSupportedTitles) {
 			const card = cardFor(title);
 			await card.locator('img').scrollIntoViewIfNeeded();
-			await expect.poll(() => readCurrentSrc(title)).not.toBe(lightSrcs.get(title));
-
-			const darkSrc = await readCurrentSrc(title);
 			const darkSourceUrls = await card
 				.locator('source[media="(prefers-color-scheme: dark)"]')
 				.evaluateAll((sources) =>
@@ -129,7 +126,12 @@ test.describe('Homepage project groups', () => {
 							.map((entry) => new URL(entry.trim().split(/\s+/)[0], location.href).href)
 					)
 				);
-			expect(darkSourceUrls).toContain(darkSrc);
+			expect(darkSourceUrls).not.toContain(lightSrcs.get(title));
+			// currentSrc is briefly '' while the dark image loads, so wait for it to
+			// land on a dark source rather than merely move off the light one.
+			await expect
+				.poll(async () => darkSourceUrls.includes(await readCurrentSrc(title)))
+				.toBe(true);
 		}
 
 		const lightOnlyCard = cardFor(lightOnlyTitle);
