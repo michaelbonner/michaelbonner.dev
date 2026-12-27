@@ -38,9 +38,10 @@
 				<A
 					className="inline"
 					href="https://developers.google.com/search/blog/2018/01/using-page-speed-in-mobile-search"
-					>Google has said</A
-				> that they use this data to rank sites in search, so I think it's important to keep an eye on
-				it. There are other tools out there to do something similar, but they all feel too complicated
+				>
+					Google has said
+				</A> that they use this data to rank sites in search, so I think it's important to keep an eye
+				on it. There are other tools out there to do something similar, but they all feel too complicated
 				and overwhelming. This tool sticks to the bare minimum I need to know, with links to more detailed
 				information when I need it.
 			</p>
@@ -48,23 +49,25 @@
 			<p>Here's a screenshot of the tool:</p>
 
 			<figure>
-				<a href="https://pagespeed.bootpack.dev/" aria-label="PageSpeed testing website"
-					><enhanced:img alt="PageSpeed Testing" src={pagespeed} /></a
-				>
+				<a href="https://pagespeed.bootpack.dev/" aria-label="PageSpeed testing website">
+					<enhanced:img alt="PageSpeed Testing" src={pagespeed} />
+				</a>
 			</figure>
 
 			<p>
-				You can find the tool here: <A className="inline" href="https://pagespeed.bootpack.dev/"
-					>pagespeed.bootpack.dev</A
-				>.
+				You can find the tool here: <A className="inline" href="https://pagespeed.bootpack.dev/">
+					pagespeed.bootpack.dev
+				</A>.
 			</p>
 
 			<p>
 				You can find the source code here: <A
 					className="inline"
-					href="https://github.com/michaelbonner/pagespeed">github.com/michaelbonner/pagespeed</A
-				>. Feel free to fork it and make it your own. You'll need an API key from Google to use it
-				in your own project.
+					href="https://github.com/michaelbonner/pagespeed"
+				>
+					github.com/michaelbonner/pagespeed
+				</A>. Feel free to fork it and make it your own. You'll need an API key from Google to use
+				it in your own project.
 			</p>
 
 			<p

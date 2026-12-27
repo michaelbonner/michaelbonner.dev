@@ -608,32 +608,35 @@
 				with some friends called <a
 					href="https://bootpackdigital.com/"
 					class="text-accent decoration-accent/40 hover:decoration-accent underline decoration-1 underline-offset-[6px] transition-[text-decoration-color] duration-150 ease-out"
-					>Bootpack Digital</a
-				>.
+				>
+					Bootpack Digital
+				</a>.
 			</h1>
 
 			<div class="text-lead text-ink-muted grid max-w-[65ch] gap-4 font-serif">
 				<p>
 					I started making websites in high school back in 2003. I actually found a copy of my first
-					site and <a class={classes.bodyLink} href="https://tuff.michaelbonner.dev/"
-						>put it up here</a
-					>. Epic, right? I don&apos;t miss the days of GeoCities. From there I made websites for
+					site and <a class={classes.bodyLink} href="https://tuff.michaelbonner.dev/">
+						put it up here
+					</a>. Epic, right? I don&apos;t miss the days of GeoCities. From there I made websites for
 					people I knew, then people they knew, and so on. Making websites was definitely my thing.
 					Since then I have worked at a handful of places making websites, web apps, and mobile
 					apps. I was also a director at a digital agency for several years, and taught a boot camp
 					for the University of Utah. Along the way I picked up a couple of
-					<a class={classes.bodyLink} href={resolve('/patents')}
-						>patents on data ingestion and linking</a
-					>. I love what I do, and I&apos;m always down to chat about it.
+					<a class={classes.bodyLink} href={resolve('/patents')}>
+						patents on data ingestion and linking
+					</a>. I love what I do, and I&apos;m always down to chat about it.
 				</p>
 				<p>
 					I really like podcasts, so I made a site to share the podcasts I listen to. You can <a
 						class={classes.bodyLink}
-						href="https://podcasts.michaelbonner.dev/">check that out here</a
-					>. I also keep a running list of
-					<a class={classes.bodyLink} href={resolve('/restaurants')}
-						>my favorite restaurants around Salt Lake</a
-					>, mapped and rated, because people ask about that more than you&apos;d think.
+						href="https://podcasts.michaelbonner.dev/"
+					>
+						check that out here
+					</a>. I also keep a running list of
+					<a class={classes.bodyLink} href={resolve('/restaurants')}>
+						my favorite restaurants around Salt Lake
+					</a>, mapped and rated, because people ask about that more than you&apos;d think.
 				</p>
 			</div>
 
@@ -758,9 +761,9 @@
 								src={otherSite.imgSrc}
 								loading="lazy"
 							/>
-							<span class="text-ui text-ink group-hover:text-accent font-sans transition-colors"
-								>{otherSite.name}</span
-							>
+							<span class="text-ui text-ink group-hover:text-accent font-sans transition-colors">
+								{otherSite.name}
+							</span>
 						</a>
 					</li>
 				{/each}
@@ -821,8 +824,10 @@
 			<p class="text-ui text-ink-muted mt-6 font-sans">
 				For the editor, hardware, and apps I reach for every day, see <a
 					class={classes.bodyLink}
-					href={resolve('/uses')}>the full list of things I use</a
-				>.
+					href={resolve('/uses')}
+				>
+					the full list of things I use
+				</a>.
 			</p>
 		</Section>
 

@@ -42,9 +42,9 @@
 			</p>
 			<div class="flex flex-wrap gap-8">
 				<p>
-					<A href="https://github-repositories-viewer.bootpack.dev/"
-						>https://github-repositories-viewer.bootpack.dev/</A
-					>
+					<A href="https://github-repositories-viewer.bootpack.dev/">
+						https://github-repositories-viewer.bootpack.dev/
+					</A>
 				</p>
 			</div>
 

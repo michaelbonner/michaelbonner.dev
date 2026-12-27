@@ -11,13 +11,18 @@ export default defineConfig({
 		tailwindcss(),
 		enhancedImages(),
 		sveltekit({
-			adapter: adapter({
+			adapter: adapter(
 				// Playwright sets E2E (see playwright.config.ts) so `vite preview` runs
-				// against local-only bindings instead of the remote D1 database.
-				platformProxy: process.env.E2E
-					? { configPath: 'wrangler.test.jsonc', persist: false }
-					: undefined
-			})
+				// against local-only bindings instead of the remote D1 database. Since
+				// adapter-cloudflare 9.1, preview runs through the Cloudflare Vite plugin,
+				// which reads the top-level `config` (not `platformProxy.configPath`).
+				process.env.E2E
+					? {
+							config: 'wrangler.test.jsonc',
+							platformProxy: { persist: false, remoteBindings: false }
+						}
+					: {}
+			)
 		}),
 		partytownVite({}),
 		devtoolsJson()

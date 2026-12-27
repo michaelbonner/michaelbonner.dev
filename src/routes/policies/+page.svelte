@@ -25,9 +25,9 @@
 		<div>
 			<p>
 				Your privacy is important to me. It is Michael Bonner&apos;s policy to respect your privacy
-				regarding any information I may collect from you across our website, <a href={resolve('/')}
-					>https://michaelbonner.dev/</a
-				>
+				regarding any information I may collect from you across our website, <a href={resolve('/')}>
+					https://michaelbonner.dev/
+				</a>
 				, and other sites I own and operate.
 			</p>
 			<p>
