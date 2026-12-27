@@ -466,7 +466,7 @@
 						<thead>
 							<tr class="border-rule-strong border-b">
 								{#each columns as column (column.key)}
-									{@const isSorted = sortKey === column.key}
+									{const isSorted = $derived(sortKey === column.key)}
 									<th
 										scope="col"
 										class={classNames('py-2', column.alignRight ? 'text-right' : '')}
@@ -499,7 +499,7 @@
 						</thead>
 						<tbody>
 							{#each visible as restaurant (restaurant.name)}
-								{@const isActive = activeName === restaurant.name}
+								{const isActive = $derived(activeName === restaurant.name)}
 								<tr
 									data-restaurant={restaurant.name}
 									onclick={() => select(restaurant.name)}
@@ -579,7 +579,7 @@
 
 					<ul class="grid gap-4 md:hidden">
 						{#each visible as restaurant (restaurant.name)}
-							{@const isActive = activeName === restaurant.name}
+							{const isActive = $derived(activeName === restaurant.name)}
 							<li
 								data-restaurant={restaurant.name}
 								class={classNames(
