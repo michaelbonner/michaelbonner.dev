@@ -78,6 +78,7 @@ test.describe('Mobile navigation', () => {
 			'Uses',
 			'Resume',
 			'Favorite Restaurants',
+			'Favorite Shows',
 			'Patents',
 			'Contact'
 		]);
@@ -97,7 +98,9 @@ test.describe('Mobile navigation', () => {
 		await menuButton(page).click();
 		await expect(mobilePanel(page)).toBeVisible();
 
-		await page.locator('footer').click({ position: { x: 5, y: 5 } });
+		// The bottom edge of the viewport: outside the header, and clear of the open
+		// panel, which grows with every link and once covered the footer's corner.
+		await page.mouse.click(5, MOBILE.height - 5);
 
 		await expect(mobilePanel(page)).toHaveCount(0);
 		await expect(menuButton(page)).toHaveAttribute('aria-expanded', 'false');
@@ -164,6 +167,7 @@ test.describe('Footer navigation', () => {
 			'Uses',
 			'Resume',
 			'Favorite Restaurants',
+			'Favorite Shows',
 			'Patents',
 			'Policies',
 			'Contact'
@@ -181,12 +185,13 @@ test.describe('Homepage links to the quieter pages', () => {
 	 * These three were reachable only from the footer. A link in the copy that is
 	 * already about the subject beats a menu item nobody opens.
 	 */
-	test('links to uses, patents, and restaurants from the body copy', async ({ page }) => {
+	test('links to uses, patents, restaurants, and shows from the body copy', async ({ page }) => {
 		const main = page.locator('main');
 
 		await expect(main.locator('a[href="/uses"]')).toHaveCount(1);
 		await expect(main.locator('a[href="/patents"]')).toHaveCount(1);
 		await expect(main.locator('a[href="/restaurants"]')).toHaveCount(1);
+		await expect(main.locator('a[href="/favorite-shows"]')).toHaveCount(1);
 	});
 
 	test('puts the uses link in the section about tooling', async ({ page }) => {

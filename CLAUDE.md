@@ -30,6 +30,9 @@ bun run test:e2e         # Run Playwright E2E tests only
 bun run og               # Regenerate all OG cards into static/og/
 bun run og home blog     # Regenerate only the named cards
 
+# Favorite shows data
+bun run tv-shows         # Refresh src/lib/data/tvShowDetails.json + posters from TVMaze
+
 # Resume PDF
 bun run resume:pdf       # Regenerate static/michael-bonner-resume.pdf from src/lib/data/resume.ts
 
@@ -123,6 +126,15 @@ database behind it:
 
 `e2e/restaurant-suggestions.test.ts` intercepts the action, so the tests do not
 need Telegram, D1, or Turnstile configured.
+
+#### Favorite Shows
+
+`/favorite-shows` is a static, filterable poster grid. `src/lib/data/tvShows.ts` is the
+hand-edited list (name, slug, TVMaze id, categories, `favorite`, optional network
+override). Everything that can be looked up (episodes, seasons, runtime, dates, TVMaze
+rating) lives in `tvShowDetails.json`, written by `bun run tv-shows`, which also saves
+posters to `src/lib/images/tv-shows/<slug>.jpg` (resized to 800px). To add a show, add an
+entry and run the script; `e2e/tv-shows.test.ts` fails if a show has no details.
 
 #### Image Handling
 

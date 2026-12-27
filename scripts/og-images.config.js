@@ -73,6 +73,17 @@ export const cards = [
 		image: 'src/lib/images/restaurants/Settebello.jpg'
 	},
 	{
+		name: 'favorite-shows',
+		route: '/favorite-shows',
+		eyebrow: 'On Repeat',
+		title: 'Favorite TV Shows',
+		description: 'The shows I rewatch, recommend, and quote too often.',
+		// A portrait poster: the tall panel keeps it whole, where the landscape
+		// `thumb` frame cropped off the top of it.
+		image: 'src/lib/images/tv-shows/severance.jpg',
+		imageFocus: 'top'
+	},
+	{
 		name: 'ellie',
 		route: '/ellie',
 		eyebrow: 'In Memory',
