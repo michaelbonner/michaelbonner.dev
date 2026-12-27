@@ -11,6 +11,7 @@
 		"lint": "prettier --check . && eslint . && prettier --check .",
 		"format": "prettier --write .",
 		"geocode": "bun ./scripts/geocode-restaurants.js",
+		"tv-shows": "bun ./scripts/fetch-tv-shows.js",
 		"og": "bun ./scripts/generate-og-images.js",
 		"resume:pdf": "bun ./scripts/generate-resume-pdf.js",
 		"out": "bun outdated",

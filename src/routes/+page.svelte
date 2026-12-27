@@ -636,7 +636,11 @@
 					</a>. I also keep a running list of
 					<a class={classes.bodyLink} href={resolve('/restaurants')}>
 						my favorite restaurants around Salt Lake
-					</a>, mapped and rated, because people ask about that more than you&apos;d think.
+					</a>, mapped and rated, because people ask about that more than you&apos;d think. And when
+					I&apos;m not eating, I&apos;m probably rewatching
+					<a class={classes.bodyLink} href={resolve('/favorite-shows')}>
+						one of my favorite shows
+					</a>.
 				</p>
 			</div>
 

@@ -54,6 +54,7 @@
 		{ label: 'Uses', href: resolve('/uses') },
 		{ label: 'Resume', href: resolve('/resume') },
 		{ label: 'Favorite Restaurants', href: resolve('/restaurants') },
+		{ label: 'Favorite Shows', href: resolve('/favorite-shows') },
 		{ label: 'Patents', href: resolve('/patents') },
 		{ label: 'Contact', href: resolve('/contact') }
 	];
@@ -64,6 +65,7 @@
 		{ label: 'Uses', href: resolve('/uses') },
 		{ label: 'Resume', href: resolve('/resume') },
 		{ label: 'Favorite Restaurants', href: resolve('/restaurants') },
+		{ label: 'Favorite Shows', href: resolve('/favorite-shows') },
 		{ label: 'Patents', href: resolve('/patents') },
 		{ label: 'Policies', href: resolve('/policies') },
 		{ label: 'Contact', href: resolve('/contact') }

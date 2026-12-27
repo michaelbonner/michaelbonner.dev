@@ -29,6 +29,12 @@ export async function GET() {
 			lastmod: '2026-08-20T09:00:00-06:00'
 		},
 		{
+			url: '/favorite-shows',
+			priority: '0.7',
+			changefreq: 'monthly',
+			lastmod: '2026-12-27T15:00:00-07:00'
+		},
+		{
 			url: '/patents',
 			priority: '0.7',
 			changefreq: 'monthly',
