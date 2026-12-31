@@ -70,6 +70,13 @@
 			title: 'Docker Desktop',
 			href: 'https://www.docker.com/products/docker-desktop/',
 			description: 'Docker Desktop is invaluable for developers.'
+		},
+		{
+			href: 'https://polypane.app/?via=bootpack',
+			title: 'Polypane',
+			description:
+				'Test your website in multiple viewports at once. Great for responsive design work.',
+			isAffiliateLink: true
 		}
 	];
 
@@ -89,13 +96,6 @@
 			title: 'Raycast',
 			description:
 				'Spotlight replacement for Mac with window management, clipboard history, and more',
-			isAffiliateLink: true
-		},
-		{
-			href: 'https://polypane.app/?via=bootpack',
-			title: 'Polypane',
-			description:
-				'Test your website in multiple viewports at once. Great for responsive design work.',
 			isAffiliateLink: true
 		},
 		{
