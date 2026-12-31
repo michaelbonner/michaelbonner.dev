@@ -66,6 +66,7 @@
 	import heritageOfSoda from '#lib/images/sites/heritageofsoda-com.webp?enhanced';
 	import homeOrganizingMadeEasy from '#lib/images/sites/homeorganizingme-com.webp?enhanced';
 	import jeremyMillerDirector from '#lib/images/sites/jeremymillerdirector-com.webp?enhanced';
+	import kellieBonner from '#lib/images/sites/kelliebonner-com.webp?enhanced';
 	import knowYourForce from '#lib/images/sites/knowyourforce-com.webp?enhanced';
 	import lifeOrDeathDocumentary from '#lib/images/sites/lifeordeathdoc-com.webp?enhanced';
 	import lostCreekContracting from '#lib/images/sites/lostcreekcontracting-com.webp?enhanced';
@@ -541,6 +542,12 @@
 			url: 'https://nocturneslc.com',
 			host: 'nocturneslc.com',
 			imgSrc: nocturneFilmSociety
+		},
+		{
+			name: 'Kellie Bonner, LCSW',
+			url: 'https://kelliebonner.com',
+			host: 'kelliebonner.com',
+			imgSrc: kellieBonner
 		}
 	].sort((a, b) => a.name.localeCompare(b.name));
 
